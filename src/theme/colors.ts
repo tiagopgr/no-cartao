@@ -1,0 +1,26 @@
+export const colors = {
+  primary: '#2563EB',
+  secondary: '#059669',
+  accent: '#F59E0B',
+  background: '#FFFFFF',
+  surface: '#F1F5F9',
+  text_primary: '#0F172A',
+  text_secondary: '#64748B',
+  error: '#DC2626',
+  success: '#16A34A',
+  warning: '#F59E0B',
+  info: '#0EA5E9',
+  border: '#E2E8F0',
+
+  // Slate Scale
+  slate_50: '#F8FAFC',
+  slate_100: '#F1F5F9',
+  slate_200: '#E2E8F0',
+  slate_300: '#CBD5E1',
+  slate_400: '#94A3B8',
+  slate_500: '#64748B',
+  slate_600: '#475569',
+  slate_700: '#334155',
+  slate_800: '#1E293B',
+  slate_900: '#0F172A',
+};
